@@ -504,3 +504,4 @@
 2026-11-28|PL 216945|Job card|PL 216945 Safetech (Markman, KGJ 578 EC; Jan WH400, Sat 12:30-13:30 AH, service call)|2026-11-28 PL 216945 (Safetech).jpg
 2026-11-28|PL 216948|Job card|PL 216948 Horn Hawlers (workshop, CAA 294-361; Jan WH400, Sat 13:30-14:30 AH)|2026-11-28 PL 216948 (Horn Hawlers).jpg
 2026-11-29|PL 216947|Job card|PL 216947 OBHI (Markman, Scania KKL 390 EC; Jan WH400, Sun 07:00-08:00 AH, service call)|2026-11-29 PL 216947 (OBHI).jpg
+2026-11-25|PL 216976|Job card|PL 216976 Alensy (Greenbushes, order 14015; Bradley, 2 x I2B9-3232, 2 x CFN-32, 2 x A-3232)|2026-11-25 PL 216976 (Alensy).jpg
