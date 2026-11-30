@@ -536,3 +536,7 @@
 2026-11-30|PL 216981|Job card|PL 216981 Bosun Brick full photo (adds 8 m SSG-25)|2026-11-30 PL 216981 (Bosun Brick) full.jpg
 2026-11-30||Supplier invoice|SAC IPE179293 (order 14028): Scania S4 DSC9 fuel filter R208.53 excl|2026-11-30 SAC IPE179293 (order 14028).pdf
 2026-11-30||Supplier invoice|JMR JTCINV138905 (order 14029, printed 24029): Hella H11 24V bulb R59.00 excl|2026-11-30 JMR JTCINV138905 (order 14029).pdf
+2026-11-28|PL 216943|Job card|PL 216943 card (Lactalis fleet 1556)|2026-11-28 PL 216943 card.jpg
+2026-11-28|DN 23918|Delivery note|DN 23918 Desler Dineo Aphane Trust (Jan, Sat: 1 x piston pump, C-2426, C-1217, 85 L hyd oil, 2 h labour, WH100)|2026-11-28 DN 23918 (Desler Dineo Aphane Trust).jpg
+2026-11-30|DN 23918|Sales invoice|INV0048468 Desler Dineo Aphane Trust (cash), R17,166.05 excl|INV0048468.pdf
+2026-11-30||Restock note|WH400 restock Jan 30-11 (2): fittings for PL 216944/946/948/949/950 + I2T-0808|2026-11-30 WH400 restock Jan (2).jpg
