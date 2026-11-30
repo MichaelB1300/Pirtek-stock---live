@@ -501,3 +501,6 @@
 2026-11-05|PL 216911|Job card|PL 216911 Woodlands Dairy (scan)|2026-11-05 PL 216911 (Woodlands Dairy) rescan.jpg
 2026-11-27|PL 216911|Sales invoice|INV0048455 Woodlands Dairy, R6,292.90 excl|INV0048455.pdf
 2026-11-28|PL 216944|Job card|PL 216944 Lactalis (Fleet Dynamic, fleet 1557, JLL 776 EC; Jan WH400, Sat 11:30-12:30 AH, service call)|2026-11-28 PL 216944 (Lactalis).jpg
+2026-11-28|PL 216945|Job card|PL 216945 Safetech (Markman, KGJ 578 EC; Jan WH400, Sat 12:30-13:30 AH, service call)|2026-11-28 PL 216945 (Safetech).jpg
+2026-11-28|PL 216948|Job card|PL 216948 Horn Hawlers (workshop, CAA 294-361; Jan WH400, Sat 13:30-14:30 AH)|2026-11-28 PL 216948 (Horn Hawlers).jpg
+2026-11-29|PL 216947|Job card|PL 216947 OBHI (Markman, Scania KKL 390 EC; Jan WH400, Sun 07:00-08:00 AH, service call)|2026-11-29 PL 216947 (OBHI).jpg
