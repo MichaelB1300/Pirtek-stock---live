@@ -502,6 +502,37 @@
 2026-11-27|PL 216911|Sales invoice|INV0048455 Woodlands Dairy, R6,292.90 excl|INV0048455.pdf
 2026-11-28|PL 216944|Job card|PL 216944 Lactalis (Fleet Dynamic, fleet 1557, JLL 776 EC; Jan WH400, Sat 11:30-12:30 AH, service call)|2026-11-28 PL 216944 (Lactalis).jpg
 2026-11-28|PL 216945|Job card|PL 216945 Safetech (Markman, KGJ 578 EC; Jan WH400, Sat 12:30-13:30 AH, service call)|2026-11-28 PL 216945 (Safetech).jpg
-2026-11-28|PL 216948|Job card|PL 216948 Horn Hawlers (workshop, CAA 294-361; Jan WH400, Sat 13:30-14:30 AH)|2026-11-28 PL 216948 (Horn Hawlers).jpg
+2026-11-28|PL 216946|Job card|PL 216946 Horn Hawlers (workshop, CAA 294-361; Jan WH400, Sat 13:30-14:30 AH)|2026-11-28 PL 216946 (Horn Hawlers).jpg
 2026-11-29|PL 216947|Job card|PL 216947 OBHI (Markman, Scania KKL 390 EC; Jan WH400, Sun 07:00-08:00 AH, service call)|2026-11-29 PL 216947 (OBHI).jpg
 2026-11-25|PL 216976|Job card|PL 216976 Alensy (Greenbushes, order 14015; Bradley, 2 x I2B9-3232, 2 x CFN-32, 2 x A-3232)|2026-11-25 PL 216976 (Alensy).jpg
+2026-11-24|PL 217052|Job card|PL 217052 VDH Freight Solutions (at Pirtek, 053 VDH FS; Dillyn WH300, 16:00-17:00, valve bank lever stuck, no parts)|2026-11-24 PL 217052 (VDH Freight).jpg
+2026-11-27|DN 23916|Delivery note|DN 23916 JMR (Jan, contact Neil: 1 x C-1626, 1 x DW-16, WH100)|2026-11-27 DN 23916 (JMR).jpg
+2026-11-24|PL 217052|Sales invoice|INV0048456 VDH Freight Solutions, R830.00 excl|INV0048456.pdf
+2026-11-26|PL 217054|Sales invoice|INV0048457 Kalahari Auto Force, R1,717.60 excl|INV0048457.pdf
+2026-11-27|PL 217055|Sales invoice|INV0048458 Kalahari Auto Force (Katanga), R3,474.60 excl|INV0048458.pdf
+2026-11-26|PL 217053|Sales invoice|INV0048459 Bergie Transport cash, R4,080.30 excl|INV0048459.pdf
+2026-11-27|DN 23916|Sales invoice|INV0048460 JMR supply only, R159.12 excl|INV0048460.pdf
+2026-11-27|DN 23889|Supplier invoice|Interpump INV00066579 (order 14000): 45cc hand pump 1,520 + 10 L tank 980 + hand lever 165.88, R2,665.88 excl, for Otis DN 23889|2026-11-27 Interpump INV00066579 (order 14000, DN 23889 Otis).pdf
+2026-11-28|PL 216943|Supplier invoice|SAC IPE179145 (order 216943): MAN TGA headlight R/H R1,815.32 excl|2026-11-28 SAC IPE179145 (order 216943).pdf
+2026-11-28|PL 216943|Supplier invoice|SAC IPE179138 (order 216943): MAN TGA headlight L/H + Volvo FH H7 globes x2 + parking globe, R1,989.52 excl|2026-11-28 SAC IPE179138 (order 216943).pdf
+2026-11-27||Supplier invoice|CBS 241724 (order 14025): 2 new drums BPW @ R1,900, 4 shoes riveted BC36STD @ R290, R4,960.00 excl|2026-11-27 CBS invoice (241724).pdf
+2026-11-30|PL 217006|Job card|PL 217006 CES Forklifts (Hunters BIT; Jan WH400, 1.5 h, service call: 1.4 m R2AT-06, 2 x DLF1-1806LPT)|2026-11-30 PL 217006 (CES Forklifts).jpg
+2026-11-30|WH400 restock|Restock note|WH400 restock 30-11-26 (Jan): 7001/02/12 1 (PL 216941), DLF1-1806LPT 2 (PL 217006); from WH100|2026-11-30 WH400 restock (Jan).jpg
+2026-11-30|PL 216948|Job card|PL 216948 Tanvicor (workshop, JHH 892 FS; Jan WH400, 10:00-11:00: 1.4 m 2SN-08, I2C-2208 (written I2B 2208, WH100), 6601/2 - 08, CFN-08)|2026-11-30 PL 216948 (Tanvicor).jpg
+2026-11-30|PL 216949|Job card|PL 216949 AMFI Composite (Struandale, Linde H40; Jan WH400, 12:00-13:00, service call: 0.5 m 2SN-06, DSF1-2006LPT, JF1-0906LPT)|2026-11-30 PL 216949 (AMFI Composite).jpg
+2026-11-26|DN 23903|Delivery note|DN 23903 Lactalis fleet 1561 JMV 587 EC (S/MAN JD: 2 x 7001/02/12, 1 h labour, WH100)|2026-11-26 DN 23903 (Lactalis).jpg
+2026-11-30|DN 23921|Delivery note|DN 23921 CRW fleet CFW03 (Jared: 1.5 m hose, BF9-0808LPT, I2T-0808, CFN-08, 2 m SSG-25, 10 L oil, 2 h)|2026-11-30 DN 23921 (CRW).jpg
+2026-10-21|PL 216487|Job card|PL 216487 Lactalis fleet 1394 FBK 511 EC (axle seats, U-bolts, brakes, chevron R295, electrical Kobus R1,360)|2026-10-21 PL 216487 (Lactalis).jpg
+2026-11-26|DN 23903|Sales invoice|INV0048462 ABSA VM fleet 1561, R2,859.80 excl|INV0048462.pdf
+2026-11-23|PL 216500|Sales invoice|INV0048463 ABSA VM fleet 1552, R16,086.20 excl (= quote QUO0013210)|INV0048463.pdf
+2026-11-30|DN 23921|Sales invoice|INV0048464 CRW Logistics cash, R1,864.70 excl|INV0048464.pdf
+2026-11-25|PL 216976|Sales invoice|INV0048465 Alensy cash, R5,480.46 excl|INV0048465.pdf
+2026-11-27|PL 216941|Sales invoice|INV0048466 Rennasance cash, R2,059.90 excl|INV0048466.pdf
+2026-11-30|PL 217006|Sales invoice|INV0048467 CES Forklift, R1,326.00 excl|INV0048467.pdf
+2026-11-30|PL 216950|Job card|PL 216950 Scribante Concrete (Rietkuil, FAW213; Jan WH400, 13:30-14:30: 1.6 m 2SN-16, DLF1-3616LPT, DLF9-3616LPT)|2026-11-30 PL 216950 (Scribante Concrete).jpg
+2026-11-30|PL 215237|Job card|PL 215237 Truck Bodies (Fuso FJ26-280 tipper, fit hyd system; Jan, WH100, 4 h; card dated 31/11/26)|2026-11-30 PL 215237 (Truck Bodies).png
+2026-11-30|PL 215238|Job card|PL 215238 Truck Bodies (Fuso FXZ26-360 tipper, PTO + hyd system; Jan, WH100, 4 h, service call; card dated 31/11/26)|2026-11-30 PL 215238 (Truck Bodies).png
+2026-11-30|PL 216981|Job card|PL 216981 Bosun Brick (Jared, WH100: 7.6 m 2SN-12, 8 DSF1-3012LPT, 0.6 m 2SN-10, 2.5 m 2SN-16, 4 I2C9-3616, 2 DLF1-3616LPT, 2 DLF1-3012LPT ...)|2026-11-30 PL 216981 (Bosun Brick).jpg
+2026-11-30|PL 216981|Job card|PL 216981 Bosun Brick full photo (adds 8 m SSG-25)|2026-11-30 PL 216981 (Bosun Brick) full.jpg
+2026-11-30||Supplier invoice|SAC IPE179293 (order 14028): Scania S4 DSC9 fuel filter R208.53 excl|2026-11-30 SAC IPE179293 (order 14028).pdf
+2026-11-30||Supplier invoice|JMR JTCINV138905 (order 14029, printed 24029): Hella H11 24V bulb R59.00 excl|2026-11-30 JMR JTCINV138905 (order 14029).pdf
