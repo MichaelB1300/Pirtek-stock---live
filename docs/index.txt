@@ -544,3 +544,19 @@
 2026-11-30||Supplier POD|JMR JTCINV138905 signed POD (same invoice as before, H11 bulb R59)|2026-11-30 JMR JTCINV138905 signed POD.pdf
 2026-11-30|DN 23922|Delivery note|DN 23922 Eazi Access (S/MAN JL, quote 14990, unit 600AJ100766): fit new kickplate on basket, repair all cracks, R4,917.43 excl|2026-11-30 DN 23922 (Eazi Access).jpg
 2026-11-30|DN 23922|Sales invoice|INV0048469 Eazi Access Rental (POZ-000100964), R4,917.43 excl|INV0048469.pdf
+2026-11-30|DN 23919|Delivery note|DN 23919 Value (JB): 1 x G-10L, 'no cost as per Landman'|2026-11-30 DN 23919 (Value).jpg
+2026-12-01|DN 23919|Sales invoice|INV0048470 Value G-10L R70.38 excl|INV0048470.pdf
+2026-11-30|DN 23928|Delivery note|DN 23928 Evo Construction (JB, order EPO159650): 1 x 24V DC coil|2026-11-30 DN 23928 (Evo Construction).jpg
+2026-12-01|DN 23928|Sales invoice|INV0048471 Evo Construction 24V DC coil R625 excl|INV0048471.pdf
+2026-11-30|DN 23923|Delivery note|DN 23923 Shukuma Flooring (JB): 2 x 2.65 m 2SN-06, I2DM-2006 (invoice I2DM-2206), I2C-1606, CFN-06|2026-11-30 DN 23923 (Shukuma Flooring).jpg
+2026-12-01|DN 23923|Sales invoice|INV0048472 Shukuma Flooring R875.08 excl|INV0048472.pdf
+2026-11-25|DN 23899|Delivery note|DN 23899 JFM Logistics (JB, order 1817/11823): cylinder R2,866.60|2026-11-25 DN 23899 (JFM Logistics).jpg
+2026-12-01|DN 23899|Sales invoice|INV0048473 JFM Logistics cylinder (ENG) R2,866.60 excl|INV0048473.pdf
+2026-11-30|PL 216948|Job card|PL 216948 Tanvicor scan (adds I2T-0808, 2nd CFN-08, service call ticked)|2026-11-30 PL 216948 (Tanvicor) scan.jpg
+2026-12-01|PL 216948|Sales invoice|INV0048474 Tanvicor R1,589.11 excl|INV0048474.pdf
+2026-11-29|PL 216947|Job card|PL 216947 OBHI scan ('WH400' at top, 'taken from WH100', R1AT#20 1.7 m)|2026-11-29 PL 216947 (OBHI) scan.jpg
+2026-12-01|PL 216947|Sales invoice|INV0048475 OBHI Markman R4,794.25 excl|INV0048475.pdf
+2026-12-01||Supplier invoice|SAC IPE179364 (order 14037): Scania wheel arch front trim LED light L/H R563.11 excl|2026-12-01 SAC IPE179364 (order 14037).pdf
+2026-12-01||Supplier invoice|HAW E063258 (PIR0014031): 4 x 1BT-04 (AH-0404), 4 x NM10-04 + 4 x NF10-04 (6601/2 - 04), R773.92 excl|2026-12-01 HAW E063258 (PIR0014031).pdf
+2026-12-01||Supplier invoice|HAW E063259 (PIR0014024): 30 x BSPF0808 (I2B-0808) R546 excl|2026-12-01 HAW E063259 (PIR0014024).pdf
+2026-12-01||Supplier invoice|Bay Lubricants IN123637 (order 14034): 1000 L HYD68 R39,970 excl|2026-12-01 Bay Lubricants IN123637 (order 14034).pdf
