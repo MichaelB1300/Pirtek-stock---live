@@ -577,3 +577,6 @@
 2026-11-27|DN 23917|Sales invoice|INV0048483 Milltrans R1,165 excl|INV0048483.pdf
 2026-12-01||Purchase order|PSA PO PIR0014039 R15,261.54 excl (6 lines, on order, not received)|2026-12-01 PO PIR0014039 (PSA).jpg
 2026-11-30|PL 217101|Supplier delivery note|HAW DN 51759 = invoice E063258 (same stock, not booked twice); written 'MW Wheels PL 217101', A0404 = A-0404|2026-11-30 HAW DN 51759 (PIR0014031, MW Wheels PL 217101).jpg
+2026-12-01|PL 217007|Job card|PL 217007 ForceFlex (George): stock as per PO0000017|2026-12-01 PL 217007 (ForceFlex).jpg
+2026-12-01|PL 217007|Customer order|ForceFlex PO0000017 (27-11-26) 19 lines R4,729.47 excl at PO prices|2026-12-01 ForceFlex PO0000017 (PL 217007).jpg
+2026-12-01|PL 216982|Job card|PL 216982 Auto Force LOA 04 loader Kalanga (13.13 WH500 Bradley): 3 hoses as per sample, service call + assembly|2026-12-01 PL 216982 (Auto Force).jpg
