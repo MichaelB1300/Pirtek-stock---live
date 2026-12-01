@@ -557,6 +557,23 @@
 2026-11-29|PL 216947|Job card|PL 216947 OBHI scan ('WH400' at top, 'taken from WH100', R1AT#20 1.7 m)|2026-11-29 PL 216947 (OBHI) scan.jpg
 2026-12-01|PL 216947|Sales invoice|INV0048475 OBHI Markman R4,794.25 excl|INV0048475.pdf
 2026-12-01||Supplier invoice|SAC IPE179364 (order 14037): Scania wheel arch front trim LED light L/H R563.11 excl|2026-12-01 SAC IPE179364 (order 14037).pdf
-2026-12-01||Supplier invoice|HAW E063258 (PIR0014031): 4 x 1BT-04 (AH-0404), 4 x NM10-04 + 4 x NF10-04 (6601/2 - 04), R773.92 excl|2026-12-01 HAW E063258 (PIR0014031).pdf
+2026-12-01||Supplier invoice|HAW E063258 (PIR0014031): 4 x 1BT-04 (A-0404), 4 x NM10-04 + 4 x NF10-04 (6601/2 - 04), R773.92 excl|2026-12-01 HAW E063258 (PIR0014031).pdf
 2026-12-01||Supplier invoice|HAW E063259 (PIR0014024): 30 x BSPF0808 (I2B-0808) R546 excl|2026-12-01 HAW E063259 (PIR0014024).pdf
 2026-12-01||Supplier invoice|Bay Lubricants IN123637 (order 14034): 1000 L HYD68 R39,970 excl|2026-12-01 Bay Lubricants IN123637 (order 14034).pdf
+2026-11-28|PL 216945|Sales invoice|INV0048476 Safetec R1,460.00 excl (R1AT-20 1.2 m, AH call out + 1 h)|INV0048476.pdf
+2026-11-28|PL 216945|Job card|PL 216945 Safetech scan|2026-11-28 PL 216945 (Safetech) scan.jpg
+2026-11-30|PL 215238|Sales invoice|INV0048477 Truck Bodies PO 107044 R5,808.82 excl (rep Johan)|INV0048477.pdf
+2026-11-30|PL 215238|Job card|PL 215238 Truck Bodies scan (date 31/11, S/MAN JP, chassis 220075 job 43866)|2026-11-30 PL 215238 (Truck Bodies) scan.jpg
+2026-11-30|DN 23925|Delivery note|DN 23925 JFM Advanced Irrigation (S/MAN JL): replace seals on 2 hyd cylinders R2,029.71 each|2026-11-30 DN 23925 (JFM Advanced Irrigation).jpg
+2026-11-30|DN 23925|Sales invoice|INV0048479 Advance Irrigation R4,059.42 excl (ENG)|INV0048479.pdf
+2026-12-01|PL 216939|Sales invoice|INV0048480 Milltrans KWL985EC tighten steering fitting R830 excl (card not seen)|INV0048480.pdf
+2026-11-30|PL 216949|Job card|PL 216949 scan: customer Masslift (AMFI crossed out), km 19902-19934|2026-11-30 PL 216949 (Masslift) scan.jpg
+2026-11-26|PL 216978|Sales invoice|INV0048437 re-issued (ref TRIBAL HOUSE/PL216978), same amounts|INV0048437.pdf
+2026-11-30|PL 216950|Sales invoice|INV0048481 Scribante GQ-PO-00000937/1 R1,959.20 excl|INV0048481.pdf
+2026-11-30|PL 216950|Job card|PL 216950 Scribante scan|2026-11-30 PL 216950 (Scribante) scan.jpg
+2026-11-13|DN 23839|Delivery note|DN 23839 Milltrans (JB): 4 x 6601/2-08|2026-11-13 DN 23839 (Milltrans).jpg
+2026-11-13|DN 23839|Sales invoice|INV0048482 Milltrans 4 x 6601/2-08 R1,530 excl|INV0048482.pdf
+2026-11-27|DN 23917|Delivery note|DN 23917 Milltrans (JB, KRZ 816 EC): 2 x 6601/2-08 + 1 h fit couplers|2026-11-27 DN 23917 (Milltrans).jpg
+2026-11-27|DN 23917|Sales invoice|INV0048483 Milltrans R1,165 excl|INV0048483.pdf
+2026-12-01||Purchase order|PSA PO PIR0014039 R15,261.54 excl (6 lines, on order, not received)|2026-12-01 PO PIR0014039 (PSA).jpg
+2026-11-30|PL 217101|Supplier delivery note|HAW DN 51759 = invoice E063258 (same stock, not booked twice); written 'MW Wheels PL 217101', A0404 = A-0404|2026-11-30 HAW DN 51759 (PIR0014031, MW Wheels PL 217101).jpg
