@@ -604,3 +604,5 @@
 2026-11-30|PL 216873|Job card|PL 216873 Bay Gas JJY 705 EC 2 drums + brake shoes, Petrus, 4.5 h, cons R800, order 14025|2026-11-30 PL 216873 (Bay Gas).jpg
 2026-11-30|PL 216873|Quote|QUO0013244 Bay Gas R10,240 excl (2 drums, 4 shoes, cons, 4.5 h)|QUO0013244.pdf
 2026-12-02||Restock note|WH300 Jan 02-12-26: 13.5 m 2SN-04 (from WH100)|2026-12-02 WH300 restock (Jan).jpg
+2026-11-30|PL 216874|Job card|PL 216874 Lactalis fleet 1561 JHV 587 EC remove diesel tank for welding + refit, Petrus, 3 h, quote 13245, no parts|2026-11-30 PL 216874 (Lactalis).jpg
+2026-11-30|PL 216874|Quote|QUO0013245 ABSA VM (Lactalis FL1561) R3,300 excl (weld tank, cons, 2.5 h)|QUO0013245.pdf
