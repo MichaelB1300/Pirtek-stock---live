@@ -590,3 +590,11 @@
 2026-12-01|PL 217101|Supplier invoice|HAW E063266 = DN 51765 (PIR0014036) MW Wheels, already booked|2026-12-01 HAW E063266 (PIR0014036).pdf
 2026-12-01||Supplier invoice|HAW E063267 (JLM5031): KCR08/10 carryover bushing R282.13 excl, job not known (asked)|2026-12-01 HAW E063267 (JLM5031).pdf
 2026-11-25|PL 215235|Supplier invoice|Hydraulic Division IN136574 (PO14017): Mitsub M035S vacuum pump R17,800 excl + PTO kit, for Pro Type PL 215235|2026-11-25 Hydraulic Division IN136574 (PO14017).pdf
+2026-11-20|DN 23879|Delivery note|African Brick Centre trailer frame weld (ENG), S/MAN JB|2026-11-20 DN 23879.jpg
+2026-11-21|DN 23874|Delivery note|BLB hyd pump repair + compensator R25,200, 0.6 m 2SN-04, 2 x BF1-0404, courier R800, order 13989, S/MAN JL|2026-11-21 DN 23874.jpg
+2026-11-30|DN 23926|Delivery note|Roadmac HYVA tipping valve R1,250 excl, S/MAN JB|2026-11-30 DN 23926.jpg
+2026-11-05|DN 23765|Delivery note|TK's Transport 1 hose + 1 h labour, order 124292|2026-11-05 DN 23765.jpg
+2026-11-06|DN 23766|Delivery note|TST 10 m NY14 black + 10 x TPU-14, S/MAN JL|2026-11-06 DN 23766.jpg
+2026-11-06|DN 23784|Delivery note|TST 5 x TPU-14, S/MAN JL|2026-11-06 DN 23784.jpg
+2026-12-01|PL 216983|Job card|PL 216983 BLB Group Joe Slovo JCB KJJ 274 EC (13.13 WH500, 14:00-15:00, service call): 1 m 2SN-04, 2 x I2B-0404, 2 x CFN-04|2026-12-01 PL 216983 (BLB Group).jpg
+2026-12-01|PL 217056|Job card|PL 217056 Much Asphalt TLB JCB HES 60774 (JPM, card dated 01-11-26, read as 01-12): 1 x JF9-0704, 13:00-14:00|2026-12-01 PL 217056 (Much Asphalt).jpg
