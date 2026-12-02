@@ -582,3 +582,4 @@
 2026-12-01|PL 216982|Job card|PL 216982 Auto Force LOA 04 loader Kalanga (13.13 WH500 Bradley): 3 hoses as per sample, service call + assembly|2026-12-01 PL 216982 (Auto Force).jpg
 2026-12-02|PL 217101|Supplier delivery note|HAW DN 51765 (PIR0014036, E64517) R831.84 excl / R956.62 incl: 8 x A-0404, 1 x NM10-04 (4 ordered), 4 x NF10-04, 8 x AH-0806, 8 x DW-06; written 'PL 217101 MW Wheels'|2026-12-02 HAW DN 51765 (PIR0014036, MW Wheels PL 217101).jpg
 2026-12-01|PL 217103|Job card|PL 217103 SBEC Engineering BLMS CAT 326 excavator, 2 hrs, no S/MAN ('-> WH400' on lines 1-3): booked WH400 Jan + I2F-0806 and clamps off WH100|2026-12-01 PL 217103 (SBEC Engineering).jpg
+2026-12-02|PL 217103|Stock note|Piet's list: unused WH400-list stock back to WH100 (3 I2FM-0806, 3 OM1-0606, 3 OF1-0606, 3 OF1-0806, 2 I2J-2116, 7 CFN-06), WH400 CF4-16 x2; plus 2 W-0404, 2 FF-1231-0406, 2 FF-1260LN-0808 (asked)|2026-12-02 Piet list (PL 217103 returns).jpg
