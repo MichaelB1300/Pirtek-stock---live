@@ -628,3 +628,8 @@
 2026-10-26|PL 215943|Sales invoice|INV0048523 ABSA VM fleet 1556 PL 215943 R4,082.50 incl|INV0048523.pdf
 2026-10-26|PL 215943|Job card|PL 215943 Lactalis fleet 1556 scan|2026-10-26 PL 215943 (Lactalis, scan).jpg
 2026-10-05|PL 216789|Job card|PL 216789 CRH Africa press 53 Sidwell, B.13/WH500, orders 13936/13931, 2 h, invoice INV0048404|2026-10-05 PL 216789 (CRH Africa, scan).jpg
+2026-11-30|PL 215237|Sales invoice|INV0048478 Truck Bodies PL 215237 R6,525.59 incl|INV0048478.pdf
+2026-11-30|PL 216873|Sales invoice|INV0048524 Bay Gas PL 216873 R11,776.00 incl|INV0048524.pdf
+2026-11-30|PL 215237|Job card|PL 215237 Truck Bodies scan (dated 31/11)|2026-11-30 PL 215237 (Truck Bodies, scan).jpg
+2026-11-23|PL 216871|Job card|PL 216871 Lactalis fleet 1551 card (QTE 13216)|2026-11-23 PL 216871 (Lactalis, card).jpeg
+2026-11-30|PL 216873|Job card|PL 216873 Bay Gas scan|2026-11-30 PL 216873 (Bay Gas, scan).jpeg
