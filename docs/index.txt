@@ -613,3 +613,4 @@
 2026-11-19|PL 216934|Job card|PL 216934 Lactalis fleet 1553 JKT 121 EC (WH400, J.P.M): tailboard bolts on Jan, rest on WH100; quote 13247, JMR order 13990|2026-11-19 PL 216934 (Lactalis, with quote ref).jpg
 2026-11-19|PL 216934|Quote|QUO0013247 ABSA VM fleet 1553 R13,702.80 excl (studs, booster, shocks, airbag, bolts, cons, 4 h)|QUO0013247.pdf
 2026-11-24||Supplier invoice|JMR JTCINV138509 (PIR13990): BPW airbag, booster, 2 shocks, bolts, nuts, 10 wheel studs, R8,270.26 excl, PL 216934|2026-11-24 JMR JTCINV138509 (PIR13990).jpg
+2026-11-26|QUO0013218|Quote|QUO0013218 v3 (sent 02-12-26 07:35) for PL 216498: R33,040.20 excl, adds exhaust cover R4,561|2026-11-26 QUO0013218 v3 (PL 216498).pdf
