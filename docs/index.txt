@@ -598,3 +598,6 @@
 2026-11-06|DN 23784|Delivery note|TST 5 x TPU-14, S/MAN JL|2026-11-06 DN 23784.jpg
 2026-12-01|PL 216983|Job card|PL 216983 BLB Group Joe Slovo JCB KJJ 274 EC (13.13 WH500, 14:00-15:00, service call): 1 m 2SN-04, 2 x I2B-0404, 2 x CFN-04|2026-12-01 PL 216983 (BLB Group).jpg
 2026-12-01|PL 217056|Job card|PL 217056 Much Asphalt TLB JCB HES 60774 (JPM, card dated 01-11-26, read as 01-12): 1 x JF9-0704, 13:00-14:00|2026-12-01 PL 217056 (Much Asphalt).jpg
+2026-11-24|PL 216872|Job card|PL 216872 Bontel JS80HXGP clutch kit + skim flywheel, Petrus, 8 h, cons R500, quote 13243, order 14013|2026-11-24 PL 216872 (Bontel).jpg
+2026-11-24|PL 216872|Quote|QUO0013243 Bontel R17,149 excl (clutch kit, spigot, flywheel machining, cons, 8 h)|QUO0013243.pdf
+2026-12-02||Restock note|WH500 Bradley 02-12-26: replaces PL 216983 + PL 216982 fittings (from WH100)|2026-12-02 WH500 restock (Bradley).jpg
