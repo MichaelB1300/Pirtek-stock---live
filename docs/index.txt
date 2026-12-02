@@ -633,3 +633,4 @@
 2026-11-30|PL 215237|Job card|PL 215237 Truck Bodies scan (dated 31/11)|2026-11-30 PL 215237 (Truck Bodies, scan).jpg
 2026-11-23|PL 216871|Job card|PL 216871 Lactalis fleet 1551 card (QTE 13216)|2026-11-23 PL 216871 (Lactalis, card).jpeg
 2026-11-30|PL 216873|Job card|PL 216873 Bay Gas scan|2026-11-30 PL 216873 (Bay Gas, scan).jpeg
+2026-12-02|PL 217057|Job card|PL 217057 Eazy Access card (WH300, Jan)|2026-12-02 PL 217057 (Eazy Access).jpg
