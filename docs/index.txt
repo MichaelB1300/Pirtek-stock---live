@@ -583,3 +583,10 @@
 2026-12-02|PL 217101|Supplier delivery note|HAW DN 51765 (PIR0014036, E64517) R831.84 excl / R956.62 incl: 8 x A-0404, 1 x NM10-04 (4 ordered), 4 x NF10-04, 8 x AH-0806, 8 x DW-06; written 'PL 217101 MW Wheels'|2026-12-02 HAW DN 51765 (PIR0014036, MW Wheels PL 217101).jpg
 2026-12-01|PL 217103|Job card|PL 217103 SBEC Engineering BLMS CAT 326 excavator, 2 hrs, no S/MAN ('-> WH400' on lines 1-3): booked WH400 Jan + I2F-0806 and clamps off WH100|2026-12-01 PL 217103 (SBEC Engineering).jpg
 2026-12-02|PL 217103|Stock note|Piet's list: unused WH400-list stock back to WH100 (3 I2FM-0806, 3 OM1-0606, 3 OF1-0606, 3 OF1-0806, 2 I2J-2116, 7 CFN-06), WH400 CF4-16 x2; plus 2 W-0404, 2 FF-1231-0406, 2 FF-1260LN-0808 (asked)|2026-12-02 Piet list (PL 217103 returns).jpg
+2026-12-01||Supplier invoice|Hydraulic Division IN139591 (order 14039): 45.5 m 4SP-16, 20 x 18 mm + 20 x 38 mm single clamps, 100 m SGX-25, 40 m SGX-32, 17 x 4SP sleeve -16; R20,350.62 excl, booked to WH100|2026-12-01 Hydraulic Division IN139591 (14039).pdf
+2026-12-01||Supplier invoice|SAC IPE179447: blank R0.00 invoice (sent twice), nothing booked|2026-12-01 SAC IPE179447 (R0).pdf
+2026-12-01||Supplier invoice|SAC IPE179461: SC7 S7 silencer cover R3,379.98 excl, no order/job (asked)|2026-12-01 SAC IPE179461.pdf
+2026-12-01||Supplier invoice|PSA PS-T00055815 (PIR0014021, pick list 55280): 32 lines R14,415.96 excl, booked to WH100|2026-12-01 PSA PS-T00055815 (PIR0014021).pdf
+2026-12-01|PL 217101|Supplier invoice|HAW E063266 = DN 51765 (PIR0014036) MW Wheels, already booked|2026-12-01 HAW E063266 (PIR0014036).pdf
+2026-12-01||Supplier invoice|HAW E063267 (JLM5031): KCR08/10 carryover bushing R282.13 excl, job not known (asked)|2026-12-01 HAW E063267 (JLM5031).pdf
+2026-11-25|PL 215235|Supplier invoice|Hydraulic Division IN136574 (PO14017): Mitsub M035S vacuum pump R17,800 excl + PTO kit, for Pro Type PL 215235|2026-11-25 Hydraulic Division IN136574 (PO14017).pdf
