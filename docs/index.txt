@@ -385,7 +385,7 @@
 2026-11-24|PL 216974|Invoice|INV0048401 Value Logistics (Hangcha F2480, LM71037756)|INV0048401.pdf
 2026-11-24|DN 23837|Invoice|INV0048402 CRH Africa (22 x G 04-LL, order 103762)|INV0048402.pdf
 2026-11-24|PL 216951|Invoice|INV0048403 CRH Africa (order 103764, fittings per sample)|INV0048403.pdf
-2026-11-24|PL 216973|Invoice|INV0048404 CRH Africa (order 103767, press 53; lines do not match the card, queried)|INV0048404.pdf
+2026-10-05|PL 216789|Invoice|INV0048404 CRH Africa PL 216789 (order 103767, press 53)|INV0048404.pdf
 2026-11-24|PL 216961|Invoice|INV0048405 Afrimat (grease pipes and fittings)|INV0048405.pdf
 2026-11-24||Supplier invoice|HAW E063158 (PIR0014010, DN 113443): 16 x BSPF0808 = I2B-0808 @ R18.20, R291.20 excl, booked to WH100|2026-11-24 HAW invoice (E063158).pdf
 2026-11-24|GQ-PO-00000860/1|Invoice|INV0048406 Scribante Concrete (counter, no DN)|INV0048406.pdf
@@ -627,3 +627,4 @@
 2026-11-30|INV0048522|Sales invoice|INV0048522 Desler Dineo Aphane Trust tip valve + 1.5 h R10,218.52 incl|INV0048522.pdf
 2026-10-26|PL 215943|Sales invoice|INV0048523 ABSA VM fleet 1556 PL 215943 R4,082.50 incl|INV0048523.pdf
 2026-10-26|PL 215943|Job card|PL 215943 Lactalis fleet 1556 scan|2026-10-26 PL 215943 (Lactalis, scan).jpg
+2026-10-05|PL 216789|Job card|PL 216789 CRH Africa press 53 Sidwell, B.13/WH500, orders 13936/13931, 2 h, invoice INV0048404|2026-10-05 PL 216789 (CRH Africa, scan).jpg
