@@ -601,3 +601,6 @@
 2026-11-24|PL 216872|Job card|PL 216872 Bontel JS80HXGP clutch kit + skim flywheel, Petrus, 8 h, cons R500, quote 13243, order 14013|2026-11-24 PL 216872 (Bontel).jpg
 2026-11-24|PL 216872|Quote|QUO0013243 Bontel R17,149 excl (clutch kit, spigot, flywheel machining, cons, 8 h)|QUO0013243.pdf
 2026-12-02||Restock note|WH500 Bradley 02-12-26: replaces PL 216983 + PL 216982 fittings (from WH100)|2026-12-02 WH500 restock (Bradley).jpg
+2026-11-30|PL 216873|Job card|PL 216873 Bay Gas JJY 705 EC 2 drums + brake shoes, Petrus, 4.5 h, cons R800, order 14025|2026-11-30 PL 216873 (Bay Gas).jpg
+2026-11-30|PL 216873|Quote|QUO0013244 Bay Gas R10,240 excl (2 drums, 4 shoes, cons, 4.5 h)|QUO0013244.pdf
+2026-12-02||Restock note|WH300 Jan 02-12-26: 13.5 m 2SN-04 (from WH100)|2026-12-02 WH300 restock (Jan).jpg
