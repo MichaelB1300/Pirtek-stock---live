@@ -580,3 +580,4 @@
 2026-12-01|PL 217007|Job card|PL 217007 ForceFlex (George): stock as per PO0000017|2026-12-01 PL 217007 (ForceFlex).jpg
 2026-12-01|PL 217007|Customer order|ForceFlex PO0000017 (27-11-26) 19 lines R4,729.47 excl at PO prices|2026-12-01 ForceFlex PO0000017 (PL 217007).jpg
 2026-12-01|PL 216982|Job card|PL 216982 Auto Force LOA 04 loader Kalanga (13.13 WH500 Bradley): 3 hoses as per sample, service call + assembly|2026-12-01 PL 216982 (Auto Force).jpg
+2026-12-02|PL 217101|Supplier delivery note|HAW DN 51765 (PIR0014036, E64517) R831.84 excl / R956.62 incl: 8 x A-0404, 1 x NM10-04 (4 ordered), 4 x NF10-04, 8 x AH-0806, 8 x DW-06; written 'PL 217101 MW Wheels'|2026-12-02 HAW DN 51765 (PIR0014036, MW Wheels PL 217101).jpg
