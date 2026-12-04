@@ -638,3 +638,4 @@
 2026-12-03|DN 23948|Delivery note|DN 23948 Genet (order 107221, JB, counter)|2026-12-03 DN 23948 (Genet).jpg
 2026-12-03|DN 23951|Delivery note|DN 23951 Brupal Transport JLL 741 FS (quote 13251, JP)|2026-12-03 DN 23951 (Brupal).jpg
 2026-12-03|PL 217061|Job card|PL 217061 Brupal Meadow Feeds (JPM, 2 x 6601/2-08)|2026-12-03 PL 217061 (Brupal).jpg
+2026-12-03|DN 23945|Delivery note|DN 23945 Masslift (JB, 2 x CEA-0909)|2026-12-03 DN 23945 (Masslift).jpg
