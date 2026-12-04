@@ -645,3 +645,5 @@
 2026-12-02|DN 23938|Delivery note|DN 23938 JMR (JP, 2 x 6601B/2-16, order Romus)|2026-12-02 DN 23938 (JMR).jpg
 2026-12-01|DN 23936|Delivery note|DN 23936 Peits (JB, order 70699, re-crimp)|2026-12-01 DN 23936 (Peits).jpg
 2026-12-01|DN 23929|Delivery note|DN 23929 JSY 674 EC (WH500 van) crimper repair, workshop use, not invoiced (Michael 04-12-26)|2026-12-01 DN 23929 (JSY 674 EC crimper repair).jpg
+2026-12-01|DN 23933|Delivery note|DN 23933 Truck Shop Guys (JB, job CF73)|2026-12-01 DN 23933 (Truck Shop Guys).jpg
+2026-12-01|DN 23932|Delivery note|DN 23932 Black Magic (JB)|2026-12-01 DN 23932 (Black Magic).jpg
