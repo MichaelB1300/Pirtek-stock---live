@@ -665,3 +665,8 @@
 07-12-26|Couplers WH400|Coupler swap|New WH400 coupler stock + returns to WH100|Couplers_WH400_07-12-26.jpg
 07-12-26|Couplers WH500|Coupler swap|New WH500 coupler stock + returns to WH100|Couplers_WH500_07-12-26.jpg
 07-12-26|Couplers WH300|Coupler swap|New WH300 coupler stock + returns to WH100|Couplers_WH300_07-12-26.jpg
+04-12-26|DN 23961|Delivery note|Hlumani Diesel, supply only|DN23961.jpg
+04-12-26|DN 23959|Delivery note|Pixie Logix, J/CAB written 0904, invoiced 09-09|DN23959.jpg
+30-11-26|DN 23934|Delivery note|Masslift, replace seals on side shift cyl, R1840|DN23934.jpg
+02-12-26|PL 217104|Job card|Value Logistics F3151|PL217104.jpg
+24-11-26|PL 217001|Job card|Lactalis fleet 1299 brakes|PL217001.jpg
