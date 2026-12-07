@@ -678,3 +678,4 @@
 26-11-26|DN 23906|Delivery note|Eazi Access basket rotary repair, Johan|DN23906.jpg
 04-12-26|DN 23957|Delivery note|Supa Crush, WH100|DN23957.jpg
 02-12-26|PL 217057|Job card|Eazi Access, WH300, Jan|PL217057.jpg
+07-12-26|PL 217063|Job card|Value Isuzu F2472, WH300, Dillyn|PL217063.jpg
