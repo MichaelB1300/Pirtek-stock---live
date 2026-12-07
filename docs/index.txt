@@ -670,3 +670,5 @@
 30-11-26|DN 23934|Delivery note|Masslift, replace seals on side shift cyl, R1840|DN23934.jpg
 02-12-26|PL 217104|Job card|Value Logistics F3151|PL217104.jpg
 24-11-26|PL 217001|Job card|Lactalis fleet 1299 brakes|PL217001.jpg
+07-12-26|PL 217116|Job card|Joubert Construction, WH400, Jan|PL217116.jpg
+04-12-26|PL 215242|Job card|Truck Bodies, WH100, Johan|PL215242.jpg
