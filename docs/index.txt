@@ -672,3 +672,5 @@
 24-11-26|PL 217001|Job card|Lactalis fleet 1299 brakes|PL217001.jpg
 07-12-26|PL 217116|Job card|Joubert Construction, WH400, Jan|PL217116.jpg
 04-12-26|PL 215242|Job card|Truck Bodies, WH100, Johan|PL215242.jpg
+03-12-26|PL 217107|Job card|Metal Line Africa, WH300, Jan|PL217107.jpg
+03-12-26|PL 216988|Job card|Afrimat Greenbushes, WH500, Bradley|PL216988.jpg
