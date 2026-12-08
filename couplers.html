@@ -114,7 +114,7 @@ let G=null, st=null, mode='all';
 const blank=()=>({who:'',q:{},x:[{c:'',v:''}]});
 function load(k){try{return Object.assign(blank(),JSON.parse(localStorage.getItem('cpl-'+$('unit').value+'-'+k)||'null')||{})}catch(e){return blank()}}
 function save(){try{localStorage.setItem('cpl-'+$('unit').value+'-'+G.k,JSON.stringify(st))}catch(e){}}
-function rows(){return DATA.filter(d=>d.g===G.k)}
+function rows(){const u=$('unit').value.split(' ')[0];return DATA.filter(d=>d.g===G.k&&(u==='WH100'||d.w.includes(u)))}
 function home(){
   G=null; $('home').hidden=false; $('count').hidden=true; $('foot').hidden=true; document.title="Couplers Count";
   $('idx').innerHTML=GROUPS.map(g=>{const s=load(g.k);const done=Object.keys(s.q).filter(k=>filled(s.q[k])).length;const tot=DATA.filter(d=>d.g===g.k).length;
@@ -127,6 +127,7 @@ function open(k){
   $('gtag').textContent='#'+G.k; document.title="Couplers Count";
   $('who').value=st.who; $('q').value=''; drawChips(); drawX(); render(); window.scrollTo(0,0);
 }
+const QOH={"WH600": {"6601B/2 - 08": 6, "6601B/2 -12": 2, "7001/02/06": 2, "7001/02/08": 2, "7001/02/12": 2}, "WH400": {"6601/2 - 08": 6, "6601B/2 - 08": 6, "6601B/2 -12": 0, "7001/02/08": 0, "7001/02/12": 2, "7001/02/16": 0, "6601B/2 -16": 0, "6601/2 -16": 2, "6601/2 -12": 2}, "WH300": {"6601B/2 - 08": 6, "6601B/2 -12": 0, "7001/02/06": 0, "7001/02/08": 0, "6601/2 - 08": 6, "6601/2 -12": 2, "6601/2 -16": 2}, "WH500": {"6601B/2 - 08": 6, "6601B/2 -12": 0, "6601B/2 -16": 0, "7001/02/04": 0, "7001/02/06": 0, "7001/02/08": 0, "6601/2 - 08": 6, "7001/02/12": 1, "6601/2 - 04": 0, "6601/2 -12": 2, "6601/2 -16": 2, "7001/02/16": 0}, "WH100": {"6601B/2 - 08": 39, "6601B/2 -06": 0, "6601B/2 -12": 14, "6601B/2 -16": 3, "6601/2 - 04": 23, "6601/2 - 06": 25, "6601/2 - 08": 21, "6601/2 -12": 2, "6601/2 -16": 1, "6601/2 -20": 5, "6601/2 -24": 4, "7001/02/04": 6, "7001/02/06": 8, "7001/02/08": 20, "7001/02/12": 10, "7001/02/16": 12, "7001/02/20": 0, "7001/02/24": 1}};
 const UNITS={wh100:0,wh600:1,wh400:2,wh300:3,wh500:4};
 function route(){ const h=(location.hash||'').slice(1).toLowerCase(); if(h in UNITS){ $('unit').selectedIndex=UNITS[h]; } open("couplers"); }
 window.addEventListener('hashchange',route);
@@ -141,7 +142,7 @@ function render(){
   const q=$('q').value.trim().toLowerCase().replace(/\s+/g,'');
   const all=rows(), r=all.filter(d=>(!q||(d.c+d.d).toLowerCase().replace(/\s+/g,'').includes(q))&&(mode==='all'||(mode==='done')===filled(st.q[d.c])));
   const done=all.filter(d=>filled(st.q[d.c])).length;
-  $('list').innerHTML=`<h2>${esc(G.n)}<small>${done} of ${all.length} counted</small></h2>`+(r.length?r.map(d=>{const v=st.q[d.c]??'';return `<div class="row${filled(v)?' done':''}"><div><div class="code">${esc(d.c)}</div><div class="desc">${esc(d.d)}</div></div><div><input id="q_${esc(d.c)}" data-c="${esc(d.c)}" inputmode="decimal" aria-label="Quantity ${esc(d.c)}" value="${esc(v)}"><div class="unit">${d.u}</div></div></div>`}).join(''):'<p class="empty">No codes match. Check the spelling, or add it under "not on the list" below.</p>');
+  $('list').innerHTML=`<h2>${esc(G.n)}<small>${done} of ${all.length} counted</small></h2>`+(r.length?r.map(d=>{const v=st.q[d.c]??'';return `<div class="row${filled(v)?' done':''}"><div><div class="code">${esc(d.c)}</div><div class="desc">${esc(d.d)}</div><div class="desc">On hand (system): <b>${(QOH[$('unit').value.split(' ')[0]]||{})[d.c]??'–'}</b> ${esc(d.u=='m'?'m':'')}</div></div><div><input id="q_${esc(d.c)}" data-c="${esc(d.c)}" inputmode="decimal" aria-label="Quantity ${esc(d.c)}" value="${esc(v)}"><div class="unit">${d.u}</div></div></div>`}).join(''):'<p class="empty">No codes match. Check the spelling, or add it under "not on the list" below.</p>');
   count();
 }
 $('list').addEventListener('input',e=>{const c=e.target.dataset.c;if(!c)return;const v=e.target.value.replace(',','.');
