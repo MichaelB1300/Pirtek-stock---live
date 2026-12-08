@@ -689,3 +689,4 @@
 07-12-26|DN 23964|Delivery note|JFM LG inspection glass 127MM, WH100|DN23964.jpg
 08-12-26|PL 217064|Job card|Silverfalls LPBV-24, WH100 (Dillyn)|PL217064.jpg
 10-11-26|PL 217051|Invoice (first print)|SBEC INV0048537 as first printed, before the 08-12-26 reprint|SBEC INV0048537 first print.pdf
+11-11-26|PL 215240|Invoice (first print)|SBEC INV0048538 as first printed (R31,464.60), before the 08-12-26 reprint (R27,385.80)|SBEC INV0048538 first print.pdf
