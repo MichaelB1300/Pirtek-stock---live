@@ -702,3 +702,4 @@
 09-12-26|DN 23954|Quotation|QUO0013284 for DN 23954 (Afrimat), R1,420.02 incl, not invoiced yet|QUO0013284 (DN 23954 Afrimat).pdf
 09-12-26|PL 217065|Job card|Pirtek Wadeville Grahamstown, Volvo GC240BLC, WH300, Dillyn|PL217065.jpg
 09-12-26|PL 216992|Job card|Easy Access fleet 5394-100992, 30 m 2SN-06 + 8 x OF1-0606, WH100, Jan|PL216992.jpg
+09-12-26|DN 23983|Delivery note|African Brake Parts 2 x 0.4 m STH-06 hoses, WH100|DN23983.jpg
