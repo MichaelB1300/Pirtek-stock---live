@@ -691,3 +691,5 @@
 10-11-26|PL 217051|Invoice (first print)|SBEC INV0048537 as first printed, before the 08-12-26 reprint|SBEC INV0048537 first print.pdf
 11-11-26|PL 215240|Invoice (first print)|SBEC INV0048538 as first printed (R31,464.60), before the 08-12-26 reprint (R27,385.80)|SBEC INV0048538 first print.pdf
 30-11-26|PL 217101|Job card|MW Wheels, order 14031/140, all parts bought out (HAW PIR0014031/14036), Jan|PL217101.jpg
+09-12-26|PL 217120|Job card|SafeTek KCY 733 EC, WH400, Jan|PL217120.jpg
+08-12-26|PL 217119|Job card|SMT Metaline trailer hoses, no parts, Jan|PL217119.jpg
