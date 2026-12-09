@@ -700,3 +700,4 @@
 09-12-26|PL 216991|Job card|Silverfalls KPY 044 EC, WH400, Jan|PL216991.jpg
 04-12-26|DN 23954|Delivery note|Afrimat order 993LJ3437: 6 x G-06LL, 5 x 421-955 (written 629-955), 5 x WE 06-LLNPT-02, WH100|DN23954.jpg
 09-12-26|DN 23954|Quotation|QUO0013284 for DN 23954 (Afrimat), R1,420.02 incl, not invoiced yet|QUO0013284 (DN 23954 Afrimat).pdf
+09-12-26|PL 217065|Job card|Pirtek Wadeville Grahamstown, Volvo GC240BLC, WH300, Dillyn|PL217065.jpg
