@@ -694,3 +694,4 @@
 09-12-26|PL 217120|Job card|SafeTek KCY 733 EC, WH400, Jan|PL217120.jpg
 08-12-26|PL 217119|Job card|SMT Metaline trailer hoses, no parts, Jan|PL217119.jpg
 07-12-26|DN 23967|Delivery note|VDH 047 VDH FS, hyd cylinder repair, C-0812 + W-0806, WH100|DN23967.jpg
+08-12-26|DN 23969|Delivery note|A Pelt order 72103, 8 x I2CM-1606 + 8 x I2CM-1806, WH100|DN23969.jpg
