@@ -693,3 +693,4 @@
 30-11-26|PL 217101|Job card|MW Wheels, order 14031/140, all parts bought out (HAW PIR0014031/14036), Jan|PL217101.jpg
 09-12-26|PL 217120|Job card|SafeTek KCY 733 EC, WH400, Jan|PL217120.jpg
 08-12-26|PL 217119|Job card|SMT Metaline trailer hoses, no parts, Jan|PL217119.jpg
+07-12-26|DN 23967|Delivery note|VDH 047 VDH FS, hyd cylinder repair, C-0812 + W-0806, WH100|DN23967.jpg
