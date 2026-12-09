@@ -695,3 +695,5 @@
 08-12-26|PL 217119|Job card|SMT Metaline trailer hoses, no parts, Jan|PL217119.jpg
 07-12-26|DN 23967|Delivery note|VDH 047 VDH FS, hyd cylinder repair, C-0812 + W-0806, WH100|DN23967.jpg
 08-12-26|DN 23969|Delivery note|A Pelt order 72103, 8 x I2CM-1606 + 8 x I2CM-1806, WH100|DN23969.jpg
+08-12-26|DN 23968|Delivery note|DH Lifts re-crimp ZN7-08, WH100|DN23968.jpg
+07-12-26|PL 217118|Job card|Wessels Boerdery Scania fleet 06, 20 L HYD68 WH400, Jan|PL217118.jpg
