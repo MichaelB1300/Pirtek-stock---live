@@ -711,3 +711,5 @@
 04-12-26|PL 216878|Job card|Lactalis fleet 1357 KWR 354 EC, replace air bag (JMR 14048), QTE 13288, Petrus|PL216878.jpg
 23-11-26|DN 23889|Delivery note|Otis (Frik Nel), quote 12902, fittings + 1.5 m 2SN-08 + 10 L hyd oil from WH100|DN23889.jpg
 07-12-26|PL 217009|Job card|Lactalis fleet 1557 JLL 776 EC, MAN headlight + indicator (SAC order 14054), QTE 13289|PL217009.jpg
+04-12-26|PL 216878|Quotation|QUO0013288 ABSA VM fleet 1357 R4,600 excl (air bag R2,950, 2 h LAB MEC1, cons R450)|QUO0013288 (PL 216878 Lactalis).pdf
+10-12-26|PL 217009|Quotation|QUO0013289 ABSA VM fleet 1557 JLL776EC R5,400 excl (indicator, marker light, MAN RH headlight, 6 globes, 2.5 h LAB MEC1)|QUO0013289 (PL 217009 Lactalis).pdf
