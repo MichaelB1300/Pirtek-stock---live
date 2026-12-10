@@ -722,3 +722,7 @@
 09-12-26|DN 23978|Delivery note|Titan Plant Hire, 2 m 2SN-08 + 2 x I2B-0808 + 2 x CFN-08|DN23978.jpg
 09-12-26|DN 23979|Delivery note|Sutherland, 2 x 0.74 m 2SN-08 hoses + 4 x DLF1-2208|DN23979.jpg
 17-11-26|PL 216494|Job card|Lactalis fleet 1557 JLL 776 EC, MAN seat and cowl (SAC 13475)|PL216494.jpg
+10-12-26|DN 23988|Delivery note|Nelson Marine, ENG new s/steel shaft (INV0048629)|DN23988.jpg
+03-12-26|DN 23946|Delivery note|PECS, ENG aluminium tank baffle + weld (INV0048630)|DN23946.jpg
+24-11-26|DN 23891|Delivery note|PECS Genset 26, ENG aluminium tank weld (INV0048631)|DN23891.jpg
+10-12-26|JTCSO144343|Supplier sales order|JMR goods issue voucher JTCGIV22351 'breakdown airbags': 2 x Type 30, 1 x SAF 2619V, 2 x Type 36, R8,800 excl; not booked (wait for tax invoice)|2026-12-10 JMR JTCSO144343 goods issue (breakdown airbags).pdf
