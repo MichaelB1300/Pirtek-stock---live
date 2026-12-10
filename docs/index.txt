@@ -710,3 +710,4 @@
 08-12-26|PL 216879|Job card|Afrimat FAW KCX 156 EC (TM 121), repair air leak, call out 2 h, Petrus, no parts|PL216879.jpg
 04-12-26|PL 216878|Job card|Lactalis fleet 1357 KWR 354 EC, replace air bag (JMR 14048), QTE 13288, Petrus|PL216878.jpg
 23-11-26|DN 23889|Delivery note|Otis (Frik Nel), quote 12902, fittings + 1.5 m 2SN-08 + 10 L hyd oil from WH100|DN23889.jpg
+07-12-26|PL 217009|Job card|Lactalis fleet 1557 JLL 776 EC, MAN headlight + indicator (SAC order 14054), QTE 13289|PL217009.jpg
