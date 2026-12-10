@@ -716,3 +716,4 @@
 23-11-26|PL 216499|Job card|Lactalis fleet 1556 JLG 243 EC, MAN service kit + mirror cover, chocks, mudguard (JMR 13994, SAC 14049), 6 h|PL216499.jpg
 08-12-26|PL 217011|Job card|Bontel fleet 106 JV 2655 GP, propshaft repair (Ferobrake 14055) + front brakes reline + new drums (14057), 4.5 h, QTE 13291|PL217011.jpg
 10-12-26|PL 216499|Quotation|QUO0013290 ABSA VM fleet 1556 JLG243EC R18,940.14 excl (MAN service, oils, chocks, mirror cover, boss, mudguard, 6 h LAB MEC1)|QUO0013290 (PL 216499 Lactalis).pdf
+10-12-26|PL 217066|Job card|Gazi Access North End fleet 5394-100965, 2 hyd hoses 2SN-06 from WH100, Dillyn|PL217066.jpg
