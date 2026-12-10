@@ -717,3 +717,8 @@
 08-12-26|PL 217011|Job card|Bontel fleet 106 JV 2655 GP, propshaft repair (Ferobrake 14055) + front brakes reline + new drums (14057), 4.5 h, QTE 13291|PL217011.jpg
 10-12-26|PL 216499|Quotation|QUO0013290 ABSA VM fleet 1556 JLG243EC R18,940.14 excl (MAN service, oils, chocks, mirror cover, boss, mudguard, 6 h LAB MEC1)|QUO0013290 (PL 216499 Lactalis).pdf
 10-12-26|PL 217066|Job card|Gazi Access North End fleet 5394-100965, 2 hyd hoses 2SN-06 from WH100, Dillyn|PL217066.jpg
+10-12-26|DN 23985|Delivery note|Advanced Irrigation, 2.2 m 2SN-08 + 2 x I2B-1008 + 2 x CFN-08, WH100|DN23985.jpg
+09-12-26|DN 23984|Delivery note|Berpie Transport JKJ 223 FS, BUZ-15L + 1 h labour|DN23984.jpg
+09-12-26|DN 23978|Delivery note|Titan Plant Hire, 2 m 2SN-08 + 2 x I2B-0808 + 2 x CFN-08|DN23978.jpg
+09-12-26|DN 23979|Delivery note|Sutherland, 2 x 0.74 m 2SN-08 hoses + 4 x DLF1-2208|DN23979.jpg
+17-11-26|PL 216494|Job card|Lactalis fleet 1557 JLL 776 EC, MAN seat and cowl (SAC 13475)|PL216494.jpg
