@@ -726,3 +726,4 @@
 03-12-26|DN 23946|Delivery note|PECS, ENG aluminium tank baffle + weld (INV0048630)|DN23946.jpg
 24-11-26|DN 23891|Delivery note|PECS Genset 26, ENG aluminium tank weld (INV0048631)|DN23891.jpg
 10-12-26|JTCSO144343|Supplier sales order|JMR goods issue voucher JTCGIV22351 'breakdown airbags': 2 x Type 30, 1 x SAF 2619V, 2 x Type 36, R8,800 excl; not booked (wait for tax invoice)|2026-12-10 JMR JTCSO144343 goods issue (breakdown airbags).pdf
+10-12-26|PL 216994|Job card|Gazi Access Linde forklift, side shift hose, Bradley: 6 m TP1WX2-06 WH100 + fittings WH500|PL216994.jpg
