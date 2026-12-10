@@ -705,3 +705,5 @@
 09-12-26|DN 23983|Delivery note|African Brake Parts 2 x 0.4 m STH-06 hoses, WH100|DN23983.jpg
 09-12-26|PL 216993|Job card|Easy Access fleet 5394101371, 18 m 2SN-08 + 4 x OF1 (0608 on card), WH100, Jan|PL216993.jpg
 2026-12-09|DN 0000000051954|Supplier invoice|HAW E063444 = DN 51954 (PIR0014062), 6 m S-TUBE 12X1.5, already booked|2026-12-09 HAW E063444 (PIR0014062).pdf
+09-12-26|DN 23980|Delivery note|ForceFlex order 140664, 20 x I2C9-1806, I2C-1806, I2B-0808, WH100|DN23980.jpg
+10-12-26|Restock 10-12-26|Stock note|Restock WH300 (BF9-1212, I2B-1212) + WH500 (JF9-1208, I2T-0808, CFN-08, 20 L oil, 3 OF1-0606 swapped for I2F-0606)|Restock 10-12-26 WH300 WH500.jpg
