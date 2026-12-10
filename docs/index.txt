@@ -709,3 +709,4 @@
 10-12-26|Restock 10-12-26|Stock note|Restock WH300 (BF9-1212, I2B-1212) + WH500 (JF9-1208, I2T-0808, CFN-08, 20 L oil, 3 OF1-0606 swapped for I2F-0606)|Restock 10-12-26 WH300 WH500.jpg
 08-12-26|PL 216879|Job card|Afrimat FAW KCX 156 EC (TM 121), repair air leak, call out 2 h, Petrus, no parts|PL216879.jpg
 04-12-26|PL 216878|Job card|Lactalis fleet 1357 KWR 354 EC, replace air bag (JMR 14048), QTE 13288, Petrus|PL216878.jpg
+23-11-26|DN 23889|Delivery note|Otis (Frik Nel), quote 12902, fittings + 1.5 m 2SN-08 + 10 L hyd oil from WH100|DN23889.jpg
