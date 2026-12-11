@@ -729,3 +729,6 @@
 10-12-26|PL 216994|Job card|Gazi Access Linde forklift, side shift hose, Bradley: 6 m TP1WX2-06 WH100 + fittings WH500|PL216994.jpg
 10-12-26|DN 23990|Delivery note|JFM, ENG manufacture new shaft + replace seals (INV0048633)|DN23990.jpg
 10-12-26|PL 217124|Job card|Autoforce Katanga AF191 DFW 512 NC, hyd tank + 60 L oil, Jan AH|PL217124.jpg
+11-12-26|PL 217123|Job card|Easy Access workshop, 2 hyd hoses 2SN-08 (18.4 m), Jan|PL217123.jpg
+11-12-26|PL 216996|Job card|Enviro-Serve Swartkops, WAP hose, Bradley WH500|PL216996.jpg
+11-12-26|PL 216995|Job card|Value Perseverance, Hancha forklift side shift hose, Bradley WH500|PL216995.jpg
