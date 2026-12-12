@@ -736,3 +736,5 @@
 11-12-26|PL 216997|Job card|Auto Force Kabega CAT LOA 04, hyd pipe 4SP-16, Bradley WH500|PL216997.jpg
 10-12-26|PL 217016|Job card|FAW workshop, 70 x GE-12LR 1/2 NPT from WH100|PL217016.jpg
 08-12-26|PL 217012|Job card|SBEC Black Magic excavator bolts + nuts (PO 14056), Jan|PL217012.jpg
+12-12-26|PL 216998|Job card|Pieter Rademeyer JCB 002 TBEC couplers, Bradley, workshop stock WH100|PL216998.jpg
+12-12-26|PL 216999|Job card|TST Sitrak LS 69 LK GP fittings + coupler, Bradley WH500|PL216999.jpg
