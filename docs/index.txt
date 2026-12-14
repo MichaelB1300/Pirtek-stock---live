@@ -758,3 +758,4 @@
 03-12-26|PL 216877|Job card|Lactalis FL 1554 JKY 935 EC mud guard pipe weld, Petrus, no stock, quote 13314|PL216877.jpg
 01-12-26|PL 216875|Job card|Bontel JX 79 CX GP accelerator cable, Petrus, Cableman IN238103 bought out, quote 13315|PL216875.jpg
 14-12-26|Restock WH300|Restock note|WH300 10 m 2SN-04 from WH100|Restock_WH300_14-12-26.jpg
+14-12-26|PL 216889|Job card|Unitrans CAA 99844 DM0004 upright weld/fit, Petrus, quote QUO0013306|PL216889.jpg
