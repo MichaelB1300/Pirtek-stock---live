@@ -440,15 +440,31 @@ function warranty(){
 }
 function low(){
   const q=$('q').value.trim().toLowerCase();
-  const dup=r=>/^(Duplicate|Same item)/.test(r.note||'');
-  let h='<p class="meta">Counted lines at 10 or less (units, metres or litres). Out of stock first, then lowest count. Duplicate spellings left out.</p>';
-  const L=D.units.map(u=>[u,u.rows.filter(r=>r.n!=null&&r.n<=10&&!dup(r)&&(!q||[r.c,r.d].join(' ').toLowerCase().includes(q))).sort((a,b)=>a.n-b.n||a.c.localeCompare(b.c))]);
-  h+=`<div class="tot">${L.map(([u,r])=>`<div><span>${esc(u.short)}</span><br><strong>${r.length}</strong> <small class="desc">${r.filter(x=>x.n<=0).length} out</small></div>`).join('')}</div>`;
-  for(const k of ['wh100','wh400','wh300','wh500','wh600']){
-    const e=L.find(([u])=>u.k===k); if(!e||!e[1].length) continue; const [u,rows]=e;
-    h+=`<h2>${esc(u.short)}<small>${rows.length} lines · ${rows.filter(x=>x.n<=0).length} out of stock</small></h2>`;
-    h+=rows.map(r=>`<div class="it"><div><div class="code">${esc(r.c)}</div><div class="desc">${esc(r.d)} · ${esc(r.s)}</div></div><div class="cnt${r.n<=0?' neg':''}">${N(r.n)} <small>${r.u==='metres'?'m':esc(r.u)}</small></div></div>`).join('');
-  }
+  const w=D.units.find(u=>u.k==='wh100'); if(!w) return '';
+  const skip=r=>/same item as|same \d+ fittings as|moved to|duplicate/i.test(r.note||'');
+  const vans={},sold={};
+  D.units.filter(u=>u.k!=='wh100').forEach(u=>u.rows.forEach(r=>{if(r.n!=null)vans[r.c]=(vans[r.c]||0)+r.n}));
+  (D.sa||[]).forEach(s=>{if(s.c&&typeof s.q==='number')sold[s.c]=(sold[s.c]||0)+s.q});
+  const G=[['Hose','under 50 m',50],['Fittings','under 20',20],['Collars','under 100',100]];
+  const grp=r=>{const c=r.c.toUpperCase();
+    if(/FERRUL|COLLAR/i.test(r.d)||/^(CFN|ZN7|CF4)-/.test(c)) return 2;
+    if(r.s==='Hoses'&&!/^(S PIPE|S-TUBE|S\/TUBE|EVW|SV-|VSTI)/.test(c)) return 0;
+    if(r.s==='Hose Fittings'||r.s==='Adaptors'||(r.s==='Hoses'&&/^(EVW|SV-|VSTI)/.test(c))) return 1;
+    return -1};
+  const L=[[],[],[]];
+  w.rows.forEach(r=>{if(r.n==null||/^CN1/i.test(r.c))return; if(r.n===0&&skip(r))return;
+    const g=grp(r); if(g<0||r.n>=G[g][2])return;
+    if(q&&![r.c,r.d].join(' ').toLowerCase().includes(q))return; L[g].push(r)});
+  const by=(a,b)=>a.n-b.n||a.c.localeCompare(b.c);
+  const cost=r=>r.lc!=null?r.lc:(r.n>0&&r.cv?r.cv/r.n:null);
+  const it=(r,g)=>`<div class="it"><div><div class="code">${esc(r.c)}</div><div class="desc">${esc(r.d)}</div><div class="desc">Vans ${N(vans[r.c]||0)} · Sold ${N(sold[r.c]||0)} · Min ${G[g][2]} · Cost ${cost(r)==null?'no price':R(cost(r))}</div></div><div class="cnt${r.n<=0?' neg':''}">${N(r.n)} <small>${g===0?'m':''}</small></div></div>`;
+  let h='<p class="meta">WH100 counted lines below the minimum: hose under 50 m, fittings under 20, collars under 100. Lowest first, items sold since the count first. Red = none in WH100. Vans = total on the MSUs. Sold = sold since the count (all units). Cost = last cost per unit excl. VAT.</p>';
+  h+=`<div class="tot">${G.map((x,g)=>`<div><span>${x[0]} (${x[1]})</span><br><strong>${L[g].length}</strong> <small class="desc">${L[g].filter(r=>r.n<=0).length} out</small></div>`).join('')}</div>`;
+  G.forEach((x,g)=>{const A=L[g].filter(r=>(sold[r.c]||0)>0).sort(by),B=L[g].filter(r=>!((sold[r.c]||0)>0)).sort(by);
+    h+=`<h2>${x[0]} ${x[1]}<small>${L[g].length} lines · ${L[g].filter(r=>r.n<=0).length} out of stock</small></h2>`;
+    if(A.length) h+=`<p class="meta"><b>Sold since the count (${A.length})</b></p>`+A.map(r=>it(r,g)).join('');
+    if(B.length) h+=`<p class="meta"><b>Not sold since the count (${B.length})</b></p>`+B.map(r=>it(r,g)).join('');
+  });
   return h;
 }
 function render(){
