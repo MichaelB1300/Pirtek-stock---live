@@ -745,3 +745,4 @@
 12-12-26|PL 217125|Job card|GC Trucks NF 19 SN GP, hyd pipe + bulkhead, Jan WH400|PL217125.jpg
 12-12-26|PL 217000|Job card|Pieter Rademeyer JCB TLB leaking hyd pipe, Bradley WH500|PL217000.jpg
 12-12-26|DN 24002|Delivery note|CFW Logistics, pneumatic fittings + AH service call, Jan|DN24002.jpg
+14-12-26|PL 217127|Job card|Reama Setshaba (Big Boy) Scania DHF274NC fault finding, Jan, no parts|PL217127.jpg
