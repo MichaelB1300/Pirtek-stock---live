@@ -738,3 +738,6 @@
 08-12-26|PL 217012|Job card|SBEC Black Magic excavator bolts + nuts (PO 14056), Jan|PL217012.jpg
 12-12-26|PL 216998|Job card|Pieter Rademeyer JCB 002 TBEC couplers, Bradley, workshop stock WH100|PL216998.jpg
 12-12-26|PL 216999|Job card|TST Sitrak LS 69 LK GP fittings + coupler, Bradley WH500|PL216999.jpg
+10-12-26|DN 23986|Delivery note|Michael Vermaak Boerdery, R2AT-20 hose + flanges, supply only (INV0048636)|DN23986.jpg
+10-12-26|DN 23992|Delivery note|Nexus, 6 x AP-06 (INV0048637)|DN23992.jpg
+11-12-26|DN 23994|Delivery note|Michael Vermaak KVB397EC, 2SN-12 hose + 1 h labour, Jan (INV0048638)|DN23994.jpg
