@@ -753,3 +753,4 @@
 14-12-26|DN 24003|Delivery note|Value Logistics 20 L HYD68, Counter|DN24003.jpg
 14-12-26|PL 217068|Job card|Scribante Greenbushes, made up hyd hoses, Dillyn (WH300 + WH100)|PL217068.jpg
 11-12-26|DN 23997|Delivery note|VW Trucking cash, hyd motor seal + gear and hyd oil, Counter (JC)|DN23997.jpg
+09-12-26|PL 216882|Job card|Lactalis fleet 1357 DWR 859 EC trailer air leak, Petrus, SAC IPE180287 bought out, quote QTE 13312|PL216882.jpg
