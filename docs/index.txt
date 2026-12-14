@@ -756,3 +756,4 @@
 09-12-26|PL 216882|Job card|Lactalis fleet 1357 DWR 859 EC trailer air leak, Petrus, SAC IPE180287 bought out, quote QTE 13312|PL216882.jpg
 08-12-26|PL 216881|Job card|Makram Transport JGP 533 FS, AH call out, Petrus, Mr Screw 14058 + SAC 14059 bought out, quote 13313|PL216881.jpg
 03-12-26|PL 216877|Job card|Lactalis FL 1554 JKY 935 EC mud guard pipe weld, Petrus, no stock, quote 13314|PL216877.jpg
+01-12-26|PL 216875|Job card|Bontel JX 79 CX GP accelerator cable, Petrus, Cableman IN238103 bought out, quote 13315|PL216875.jpg
