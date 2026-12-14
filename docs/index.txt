@@ -746,3 +746,8 @@
 12-12-26|PL 217000|Job card|Pieter Rademeyer JCB TLB leaking hyd pipe, Bradley WH500|PL217000.jpg
 12-12-26|DN 24002|Delivery note|CFW Logistics, pneumatic fittings + AH service call, Jan|DN24002.jpg
 14-12-26|PL 217127|Job card|Reama Setshaba (Big Boy) Scania DHF274NC fault finding, Jan, no parts|PL217127.jpg
+11-12-26|DN 23996|Delivery note|Titan Plant Hire cash supply only, Counter|DN23996.jpg
+11-12-26|DN 23999|Delivery note|Kalahari Auto Force hyd pump + oil, Bradley|DN23999.jpg
+11-12-26|DN 24000|Delivery note|Kalahari Auto Force supply only, Dillyn|DN24000.jpg
+12-12-26|DN 24001|Delivery note|Primestar after hours 1 hose, Bradley|DN24001.jpg
+14-12-26|DN 24003|Delivery note|Value Logistics 20 L HYD68, Counter|DN24003.jpg
