@@ -760,3 +760,5 @@
 14-12-26|Restock WH300|Restock note|WH300 10 m 2SN-04 from WH100|Restock_WH300_14-12-26.jpg
 14-12-26|PL 216889|Job card|Unitrans CAA 99844 DM0004 upright weld/fit, Petrus, quote QUO0013306|PL216889.jpg
 14-12-26|PL 217151|Job card|Silver Falls Markman leaking hyd pipe, after hours, Bradley WH500|PL217151.jpg
+02-12-26|PL 216876|Job card|Scribante JFJ 867 FS breakdown Linton Grange + workshop diesel hoses, Petrus, quote 13316|PL216876.jpg
+02-12-26|DN 23947|Delivery note|Scribante Concrete 1 m STH-08 hose + machine and weld, ref PL 216876|DN23947.jpg
