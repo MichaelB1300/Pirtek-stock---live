@@ -762,3 +762,4 @@
 14-12-26|PL 217151|Job card|Silver Falls Markman leaking hyd pipe, after hours, Bradley WH500|PL217151.jpg
 02-12-26|PL 216876|Job card|Scribante JFJ 867 FS breakdown Linton Grange + workshop diesel hoses, Petrus, quote 13316|PL216876.jpg
 02-12-26|DN 23947|Delivery note|Scribante Concrete 1 m STH-08 hose + machine and weld, ref PL 216876|DN23947.jpg
+15-12-26|PL 217152|Job card|Nexus Markman Volvo EMO 26 re-crimp, Bradley WH500, no parts|PL217152.jpg
